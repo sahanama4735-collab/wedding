@@ -1,0 +1,1661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sannidh & Sanjana | Wedding Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --green:#343c27;
+    --deep-green:#293321;
+    --cream:#f6f1e5;
+    --white:#fffdf7;
+    --gold:#c1a66d;
+    --text:#424333;
+    --script:'Great Vibes',cursive;
+    --serif:'Cormorant Garamond',serif;
+    --sans:'Montserrat',sans-serif;
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior:smooth;
+    scroll-padding-top:70px;
+}
+
+body {
+    font-family:var(--serif);
+    color:var(--text);
+    background:var(--cream);
+    overflow-x:hidden;
+}
+
+a {text-decoration:none;}
+img {max-width:100%;display:block;}
+section {position:relative;overflow:hidden;}
+
+.section-inner {
+    width:min(1100px,90%);
+    margin:auto;
+}
+
+/* HEADER */
+
+header {
+    height:65px;
+    background:var(--green);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 9%;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo {
+    font:35px var(--script);
+    color:white;
+}
+
+.logo span {color:var(--gold);}
+
+nav {
+    display:flex;
+    align-items:center;
+    gap:32px;
+}
+
+nav a {
+    color:#f8f2e5;
+    font:11px var(--serif);
+    letter-spacing:1px;
+}
+
+nav a:hover {color:var(--gold);}
+
+nav .join {
+    border:1px solid #c5b68e;
+    border-radius:30px;
+    padding:8px 24px;
+}
+
+.menu {
+    display:none;
+    border:0;
+    background:transparent;
+    color:white;
+    font-size:27px;
+    cursor:pointer;
+}
+
+/* COMMON */
+
+.eyebrow {
+    font:10px var(--sans);
+    letter-spacing:3px;
+    text-transform:uppercase;
+}
+
+.script-title {
+    font:clamp(40px,5vw,58px) var(--script);
+}
+
+.gold-line {
+    width:110px;
+    height:1px;
+    background:var(--gold);
+    margin:18px auto;
+    position:relative;
+}
+
+.gold-line::after {
+    content:"♡";
+    position:absolute;
+    left:50%;
+    top:-13px;
+    transform:translateX(-50%);
+    color:var(--gold);
+    padding:0 8px;
+    font-size:19px;
+}
+
+.btn {
+    display:inline-block;
+    padding:12px 25px;
+    border:1px solid var(--gold);
+    border-radius:30px;
+    background:var(--green);
+    color:white;
+    font:10px var(--sans);
+    letter-spacing:1px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.btn:hover {
+    background:var(--deep-green);
+    transform:translateY(-3px);
+}
+
+/* YOUR UPLOADED BACKGROUND IMAGE
+   Keep bg1.webp in the same folder as this HTML file.
+*/
+
+/* HOME - FIRST PANEL */
+
+.hero {
+    min-height:650px;
+    display:flex;
+    align-items:center;
+    padding:55px 10%;
+
+    background-image:url("bg1.png");
+    background-repeat:no-repeat;
+    background-size:100% 305%;
+    background-position:center top;
+}
+
+.hero-content {
+    width:55%;
+    text-align:center;
+    max-width:540px;
+}
+
+.hero h1 {
+    font:clamp(55px,7vw,82px) var(--script);
+    color:var(--green);
+    margin:15px 0;
+    line-height:1.2;
+}
+
+.hero h1 span {
+    font:.48em var(--serif);
+    color:var(--gold);
+}
+
+.hero .eyebrow {color:#665f4b;}
+
+.hero-date {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+    margin:24px auto;
+    font:11px var(--sans);
+    letter-spacing:2px;
+}
+
+.hero-date strong {
+    font:38px var(--serif);
+    color:var(--green);
+}
+
+.date-part {
+    padding:0 15px;
+    border-left:1px solid var(--gold);
+    border-right:1px solid var(--gold);
+}
+
+/* INVITATION - SECOND PANEL */
+
+.invitation {
+    min-height:330px;
+    padding:55px 8%;
+    color:var(--cream);
+
+    background-image:url("bg1.png");
+    background-repeat:no-repeat;
+    background-size:100% 408%;
+    background-position:center 43.5%;
+}
+
+.invitation-layout {
+    width:min(950px,100%);
+    margin:auto;
+    display:grid;
+    grid-template-columns:.8fr 1.2fr;
+    gap:50px;
+    align-items:center;
+}
+
+.invitation-copy {text-align:center;}
+
+.invitation-copy h2 {
+    font:50px/1.15 var(--script);
+    color:var(--cream);
+    margin:25px 0;
+}
+
+.invitation-copy .eyebrow {color:var(--gold);}
+
+.invitation-copy p {
+    font-size:11px;
+    letter-spacing:2px;
+    line-height:2;
+}
+.envelope {
+    width: 200%;
+    max-width: 300px;
+    height: 150px;
+    position: relative;
+    margin: auto;
+    left: 200px;
+    top: 10px;
+    border: none;
+    background: #e9dfc9;
+    cursor: pointer;
+    box-shadow: 0 15px 35px #0005;
+    transition: .4s;
+}
+
+.envelope:hover {
+    transform:translate(0,-7px);
+}
+
+.envelope::before {
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(145deg,#f8f0df,#d9cdb4);
+    clip-path:polygon(0 0,100% 0,50% 60%);
+    z-index:2;
+}
+
+.envelope::after {
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(35deg,#d4c6a8,#f5ecda);
+    clip-path:polygon(0 100%,50% 48%,100% 100%);
+    z-index:3;
+}
+
+.seal {
+    width:70px;
+    height:65px;
+    background:var(--green);
+    border:2px solid var(--gold);
+    border-radius:50%;
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+    z-index:4;
+    display:grid;
+    place-items:center;
+    color:#e7d8ac;
+    font:20px var(--script);
+}
+
+/* POPUP */
+
+.modal {
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:200;
+    background:#000b;
+    padding:20px;
+    place-items:center;
+}
+
+.modal.show {display:grid;}
+
+.modal-content {
+    width:min(430px,100%);
+    padding:45px 25px;
+    background:var(--cream);
+    border:1px solid var(--gold);
+    text-align:center;
+    position:relative;
+}
+
+.modal-content h2 {
+    font:48px var(--script);
+    color:var(--green);
+    margin:15px 0;
+}
+
+.close {
+    position:absolute;
+    right:15px;
+    top:8px;
+    font-size:28px;
+    border:0;
+    background:none;
+    cursor:pointer;
+}
+
+/* OUR STORY - THIRD PANEL */
+
+.story {
+    padding:65px 8%;
+
+    background-image:url("bg1.webp");
+    background-repeat:no-repeat;
+    background-size:100% 370%;
+    background-position:center 78.5%;
+}
+
+.story-layout {
+    width:min(950px,100%);
+    margin:auto;
+    display:grid;
+    grid-template-columns:.9fr 1.2fr .55fr;
+    align-items:center;
+    gap:45px;
+}
+
+.story-photo {
+    width:100%;
+    height:330px;
+    border-radius:50% 50% 0 0;
+    object-fit:cover;
+    border:6px solid white;
+    outline:1px solid var(--gold);
+}
+
+.story-copy h2 {
+    color:var(--green);
+    margin:12px 0;
+}
+
+.story-copy .eyebrow {color:#837b65;}
+
+.story-copy p {
+    font-size:16px;
+    line-height:1.7;
+}
+
+.story-note {
+    border-left:1px solid var(--gold);
+    padding:25px 10px;
+    font:28px var(--script);
+    color:var(--green);
+    text-align:center;
+    transform:rotate(-5deg);
+}
+
+/* COUNTDOWN - GREEN FLORAL PANEL */
+
+.countdown {
+    min-height:240px;
+    padding:55px 8%;
+    color:var(--cream);
+
+    background-image:url("bg1.png");
+    background-repeat:no-repeat;
+    background-size:100% 625%;
+    background-position:center bottom;
+}
+
+.countdown-layout {
+    width:min(950px,100%);
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+}
+
+.countdown-copy h2 {
+    color:var(--cream);
+    margin:12px 0;
+}
+
+.countdown-copy .eyebrow {color:var(--gold);}
+
+.timer {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+}
+
+.time {
+    width:78px;
+    height:82px;
+    background:var(--cream);
+    color:var(--green);
+    border:1px solid var(--gold);
+    border-radius:14px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+
+.time strong {
+    font:30px var(--serif);
+    line-height:1.1;
+}
+
+.time span {
+    font:9px var(--sans);
+    letter-spacing:1px;
+}
+
+/* EVENTS */
+
+.events {
+    background:var(--cream);
+    padding:75px 8%;
+    text-align:center;
+}
+
+.events .script-title {color:var(--green);}
+
+.event-grid {
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    max-width:850px;
+    gap:20px;
+    margin:35px auto 0;
+}
+
+.event-card {
+    background:var(--white);
+    border:1px solid #dfd1ad;
+    padding:30px 20px;
+    box-shadow:0 8px 25px #75633b12;
+}
+
+.event-card h3 {
+    font:37px var(--script);
+    color:var(--green);
+    margin:10px;
+}
+
+.event-card .eyebrow {color:var(--gold);}
+.event-card p {margin:6px;}
+
+/* GALLERY */
+
+.gallery {
+    background:var(--green);
+    color:var(--cream);
+    padding:65px 8%;
+    text-align:center;
+}
+
+.gallery .script-title {color:var(--cream);}
+
+.gallery-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    max-width:950px;
+    margin:35px auto 0;
+}
+
+.gallery-grid img {
+    width:100%;
+    height:230px;
+    object-fit:cover;
+    border:5px solid var(--cream);
+    transition:.4s;
+}
+
+.gallery-grid img:hover {transform:scale(1.03);}
+
+/* VENUE */
+
+.venue {
+    padding:75px 8%;
+    text-align:center;
+    background:var(--cream);
+}
+
+.venue-card {
+    max-width:650px;
+    margin:30px auto 0;
+    background:var(--white);
+    padding:35px 20px;
+    border:1px solid var(--gold);
+    box-shadow:0 10px 30px #75633b18;
+}
+
+.venue-card h3 {
+    font:40px var(--script);
+    color:var(--green);
+    margin:12px;
+}
+
+.venue-card p {margin:12px;}
+
+/* RSVP */
+
+.rsvp {
+    background:var(--green);
+    color:var(--cream);
+    text-align:center;
+    padding:70px 8%;
+}
+
+.rsvp .script-title {color:var(--cream);}
+.rsvp .eyebrow {color:var(--gold);}
+
+.form {
+    width:min(470px,100%);
+    margin:30px auto 0;
+    text-align:left;
+    display:grid;
+    gap:12px;
+}
+
+.form label {font:11px var(--sans);}
+
+.form input,
+.form select,
+.form textarea {
+    width:100%;
+    padding:13px;
+    background:var(--white);
+    border:1px solid var(--gold);
+    font:13px var(--sans);
+    color:var(--text);
+    border-radius:3px;
+}
+
+.form button {cursor:pointer;}
+
+/* FOOTER */
+
+footer {
+    padding:40px 20px;
+    text-align:center;
+    background:var(--deep-green);
+    color:var(--cream);
+}
+
+footer h2 {
+    font:44px var(--script);
+    color:var(--gold);
+    margin:10px;
+}
+
+footer p {margin:12px;}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:800px) {
+
+    header {padding:0 6%;}
+
+    .menu {display:block;}
+
+    nav {
+        display:none;
+        position:absolute;
+        top:65px;
+        left:0;
+        width:100%;
+        background:var(--green);
+        flex-direction:column;
+        gap:20px;
+        padding:25px;
+    }
+
+    nav.open {display:flex;}
+
+    .hero {
+        min-height:440px;
+        padding:40px 5%;
+    }
+
+    .hero-content {width:72%;}
+
+    .invitation-layout {
+        grid-template-columns:1fr;
+        gap:35px;
+    }
+
+    .story-layout {
+        grid-template-columns:1fr 1.2fr;
+        gap:25px;
+    }
+
+    .story-note {display:none;}
+
+    .countdown-layout {
+        flex-direction:column;
+        text-align:center;
+    }
+}
+
+@media(max-width:540px) {
+
+    header {height:60px;}
+    nav {top:60px;}
+
+    section {padding:48px 6%;}
+
+    .hero {
+        min-height:440px;
+        background-size:100% 305%;
+        background-position:center top;
+    }
+
+    .hero-content {
+        width:100%;
+        padding:30px 10px;
+    }
+
+    .hero h1 {font-size:60px;}
+
+    .hero-date {gap:10px;}
+    .hero-date strong {font-size:30px;}
+
+    .invitation {
+        padding:50px 7%;
+        background-size:100% 408%;
+        background-position:center 43.5%;
+    }
+
+    .envelope {height:190px;}
+
+  m
+    .countdown {
+        background-size:100% 625%;
+        background-position:center bottom;
+    }
+
+    .countdown-layout {gap:25px;}
+
+    .time {
+        width:65px;
+        height:70px;
+    }
+
+    .time strong {font-size:25px;}
+
+    .event-grid {grid-template-columns:1fr;}
+
+    .gallery-grid {
+        grid-template-columns:1fr 1fr;
+        gap:10px;
+    }
+
+    .gallery-grid img {height:160px;}
+
+    .script-title {font-size:43px;}
+}
+
+/* MOBILE & ANDROID RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+
+    header {
+        height: 65px;
+        padding: 0 6%;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: var(--green);
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 25px;
+        z-index: 999;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 40px 5%;
+        background-size: auto 305%;
+        background-position: center top;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 500px;
+        margin: auto;
+    }
+
+    .hero h1 {
+        font-size: clamp(48px, 10vw, 65px);
+    }
+
+    .invitation {
+        padding: 50px 6%;
+        background-size: auto 408%;
+    }
+
+    .invitation-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .invitation-copy h2 {
+        font-size: 45px;
+    }
+
+    .envelope {
+        width: 100%;
+        max-width: 420px;
+        height: 200px;
+        left: 0;
+        margin: auto;
+    }
+
+    .story {
+        padding: 50px 6%;
+    }
+
+    .story-layout {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .story-note {
+        display: none;
+    }
+
+    .story-photo {
+        height: 300px;
+    }
+
+    .countdown-layout {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .timer {
+        justify-content: center;
+    }
+
+    .event-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gallery-grid img {
+        height: 190px;
+    }
+
+    .venue-card {
+        padding: 25px 15px;
+    }
+}
+
+
+/* MOBILE PHONES */
+
+@media (max-width: 540px) {
+
+    html {
+        scroll-padding-top: 60px;
+    }
+
+    header {
+        height: 60px;
+    }
+
+    nav {
+        top: 60px;
+    }
+
+    section {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .hero {
+        min-height: 430px;
+        padding: 35px 5%;
+        background-size: auto 305%;
+        background-position: center top;
+    }
+
+    .hero-content {
+        width: 100%;
+        padding: 20px 5px;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+        line-height: 1.2;
+    }
+
+    .hero-date {
+        gap: 10px;
+        font-size: 9px;
+    }
+
+    .hero-date strong {
+        font-size: 30px;
+    }
+
+    .date-part {
+        padding: 0 10px;
+    }
+
+    .btn {
+        padding: 12px 20px;
+        font-size: 10px;
+    }
+
+    .invitation {
+        padding: 45px 6%;
+        background-size: auto 408%;
+        background-position: center 43.5%;
+    }
+
+    .invitation-copy h2 {
+        font-size: 42px;
+    }
+
+    .envelope {
+        width: 100%;
+        max-width: 340px;
+        height: 175px;
+        left: 0;
+    }
+
+    .seal {
+        width: 60px;
+        height: 60px;
+    }
+
+    .modal {
+        padding: 15px;
+    }
+
+    .modal-content {
+        padding: 40px 18px;
+    }
+
+    .modal-content h2 {
+        font-size: 40px;
+    }
+
+    .story {
+        padding: 50px 7%;
+        background-size: auto 370%;
+        background-position: center 78.5%;
+    }
+
+    .story-layout {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .story-photo {
+        width: 75%;
+        max-width: 260px;
+        height: 310px;
+        margin: auto;
+    }
+
+    .story-copy {
+        padding: 5px;
+    }
+
+    .story-copy .gold-line {
+        margin: 18px auto;
+    }
+
+    .story-copy p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .countdown {
+        padding: 45px 5%;
+        background-size: auto 625%;
+        background-position: center bottom;
+    }
+
+    .countdown-copy h2 {
+        font-size: 40px;
+    }
+
+    .timer {
+        display: grid;
+        grid-template-columns: repeat(2, 75px);
+        gap: 12px;
+    }
+
+    .time {
+        width: 75px;
+        height: 75px;
+    }
+
+    .time strong {
+        font-size: 25px;
+    }
+
+    .event-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .event-card {
+        padding: 25px 15px;
+    }
+
+    .event-card h3 {
+        font-size: 34px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+    }
+
+    .gallery-grid img {
+        height: 145px;
+        border-width: 3px;
+    }
+
+    .venue-card {
+        padding: 25px 12px;
+    }
+
+    .venue-card h3 {
+        font-size: 35px;
+    }
+
+    .venue-card p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .rsvp {
+        padding: 50px 6%;
+    }
+
+    .form {
+        width: 100%;
+    }
+
+    .form input,
+    .form select,
+    .form textarea {
+        font-size: 16px;
+        padding: 13px;
+    }
+
+    footer {
+        padding: 35px 15px;
+    }
+
+    footer h2 {
+        font-size: 36px;
+    }
+}
+
+
+/* VERY SMALL ANDROID PHONES */
+
+@media (max-width: 360px) {
+
+    .hero h1 {
+        font-size: 44px;
+    }
+
+    .hero-date {
+        gap: 7px;
+    }
+
+    .hero-date strong {
+        font-size: 26px;
+    }
+
+    .story-photo {
+        width: 85%;
+        height: 280px;
+    }
+
+    .timer {
+        grid-template-columns: repeat(2, 68px);
+    }
+
+    .time {
+        width: 68px;
+        height: 70px;
+    }
+
+    .gallery-grid img {
+        height: 125px;
+    }
+
+    .script-title {
+        font-size: 38px;
+    }
+}
+
+
+/* LANDSCAPE MOBILE */
+
+@media (max-width: 800px) and (orientation: landscape) {
+
+    .hero {
+        min-height: 420px;
+    }
+
+    .story-photo {
+        height: 240px;
+    }
+
+    .envelope {
+        max-width: 380px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <a class="logo" href="#home">S<span>♡</span>S</a>
+
+    <button class="menu" id="menu">☰</button>
+
+    <nav id="navigation">
+        <a href="#home">Home</a>
+        <a href="#story">Our Story</a>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#rsvp">RSVP</a>
+        <a href="#rsvp" class="join">Join Us</a>
+    </nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="eyebrow">Together Forever</p>
+
+        <h1>Sannidh <span>&</span> Sanjana</h1>
+
+        <div class="gold-line"></div>
+
+        <p class="eyebrow">We Are Getting Married</p>
+
+        <div class="hero-date">
+            <span>SAT</span>
+
+            <div class="date-part">
+                <strong>26</strong>
+            </div>
+
+            <span>APR 2027</span>
+        </div>
+
+        <a href="#invitation" class="btn">
+            ✉ Open Our Invitation
+        </a>
+
+    </div>
+</section>
+
+<!-- INVITATION -->
+
+<section class="invitation" id="invitation">
+
+    <div class="invitation-layout">
+
+        <div class="invitation-copy">
+
+            <p class="eyebrow">You're Invited</p>
+
+            <div class="gold-line"></div>
+
+            <h2>A Special<br>Invitation</h2>
+
+            <p>CLICK THE ENVELOPE</p>
+            <p>TO OPEN OUR WEDDING DETAILS</p>
+
+        </div>
+
+        <button class="envelope" id="openEnvelope"
+            aria-label="Open wedding invitation">
+
+            <div class="seal">S♡S</div>
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- INVITATION POPUP -->
+
+<div class="modal" id="modal">
+
+    <div class="modal-content">
+
+        <button class="close" id="closeModal">×</button>
+
+        <p class="eyebrow">With Love and Blessings</p>
+
+        <h2>Sannidh & Sanjana</h2>
+
+        <div class="gold-line"></div>
+
+        <p>We joyfully invite you to celebrate our wedding.</p>
+
+        <p style="margin-top:15px">26 April 2027</p>
+
+        <p>Your presence will make our day special.</p>
+
+        <a href="#events" class="btn" id="popupDetails">
+            View Wedding Details
+        </a>
+
+    </div>
+
+</div>
+
+<!-- OUR STORY -->
+
+<section class="story" id="story">
+
+    <div class="story-layout">
+
+        <div>
+
+            <img class="story-photo"
+                src="p4.jpg"
+                alt="Wedding couple">
+
+        </div>
+
+        <div class="story-copy">
+
+            <p class="eyebrow">Our Story</p>
+
+            <div class="gold-line" style="margin-left:0"></div>
+
+            <h2 class="script-title">How We Met</h2>
+
+            <p>
+                It all started with a simple conversation,
+                which turned into countless memories,
+                beautiful moments and a wonderful journey
+                of love.
+
+                Now, we are excited to begin our forever
+                together.
+            </p>
+
+            <br>
+
+            <button class="btn" id="readMore">Read More ♡</button>
+
+            <p id="moreStory" hidden>
+                Every little moment has brought us closer.
+                We are grateful for the love and blessings
+                of our families and friends.
+            </p>
+
+        </div>
+
+        <div class="story-note">
+            Two hearts<br>
+            One journey<br>
+            Forever ♡
+        </div>
+
+    </div>
+
+</section>
+
+<!-- COUNTDOWN -->
+
+<section class="countdown">
+
+    <div class="countdown-layout">
+
+        <div class="countdown-copy">
+
+            <p class="eyebrow">Countdown to Our Big Day</p>
+
+            <h2 class="script-title">The Wait Is Almost Over</h2>
+
+            <div class="gold-line"></div>
+
+        </div>
+
+        <div class="timer">
+
+            <div class="time">
+                <strong id="days">00</strong>
+                <span>Days</span>
+            </div>
+
+            <div class="time">
+                <strong id="hours">00</strong>
+                <span>Hours</span>
+            </div>
+
+            <div class="time">
+                <strong id="minutes">00</strong>
+                <span>Minutes</span>
+            </div>
+
+            <div class="time">
+                <strong id="seconds">00</strong>
+                <span>Seconds</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <p id="countdownMessage" style="text-align:center;margin-top:15px"></p>
+
+</section>
+
+<!-- EVENTS -->
+
+<section class="events" id="events">
+
+    <p class="eyebrow">Save the Date</p>
+
+    <h2 class="script-title">Wedding Celebrations</h2>
+
+    <div class="gold-line"></div>
+
+    <div class="event-grid">
+
+        <div class="event-card">
+            <p class="eyebrow">Celebration One</p>
+            <h3>Haldi Ceremony</h3>
+            <p>Date: Add Date</p>
+            <p>Time: Add Time</p>
+            <p>Venue: Add Venue</p>
+        </div>
+
+        <div class="event-card">
+            <p class="eyebrow">Celebration Two</p>
+            <h3>Mehendi Ceremony</h3>
+            <p>Date: Add Date</p>
+            <p>Time: Add Time</p>
+            <p>Venue: Add Venue</p>
+        </div>
+
+        <div class="event-card">
+            <p class="eyebrow">The Big Day</p>
+            <h3>Wedding Muhurtham</h3>
+            <p>Date: Add Date</p>
+            <p>Time: Add Time</p>
+            <p>Venue: Add Venue</p>
+        </div>
+
+        <div class="event-card">
+            <p class="eyebrow">Dinner & Joy</p>
+            <h3>Reception</h3>
+            <p>Date: Add Date</p>
+            <p>Time: Add Time</p>
+            <p>Venue: Add Venue</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+
+    <p class="eyebrow">Our Precious Moments</p>
+
+    <h2 class="script-title">Beautiful Memories</h2>
+
+    <div class="gold-line"></div>
+
+    <div class="gallery-grid">
+
+        <img src="p1.jpg" alt="Wedding">
+
+        <img src="p4.jpg" alt="Wedding">
+
+        <img src="p1.jpg" alt="Flowers">
+
+        <img src="p5.jpg" alt="Couple">
+
+        <img src="p2.jpg" alt="Wedding decoration">
+
+        <img src="p5.jpg" alt="Wedding table">
+
+    </div>
+
+</section>
+
+<!-- VENUE -->
+
+<section class="venue" id="venue">
+
+    <p class="eyebrow">Join Our Celebration</p>
+
+    <h2 class="script-title">Wedding Venue</h2>
+
+    <div class="gold-line"></div>
+
+    <div class="venue-card">
+
+        <h3>Sannidh & Sanjana</h3>
+
+        <p><b>Marriage Hall:</b> Add Hall Name</p>
+
+        <p><b>Address:</b> Add Complete Address</p>
+
+        <p><b>Date:</b> Add Wedding Date</p>
+
+        <p><b>Time:</b> Add Muhurtham Time</p>
+
+        <a class="btn" id="mapLink"
+            target="_blank" rel="noopener">
+            View Google Maps
+        </a>
+
+    </div>
+
+</section>
+
+<!-- RSVP -->
+
+<section class="rsvp" id="rsvp">
+
+    <p class="eyebrow">Kindly Respond</p>
+
+    <h2 class="script-title">Will You Join Us?</h2>
+
+    <div class="gold-line"></div>
+
+    <p>Your presence is our greatest gift.</p>
+
+    <form class="form" id="rsvpForm">
+
+        <label>Your Name</label>
+
+        <input type="text" id="guestName"
+            placeholder="Enter your name" required>
+
+        <label>Number of Guests</label>
+
+        <select id="guestCount" required>
+            <option value="">Select Guests</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+        </select>
+
+        <label>Will You Attend?</label>
+
+        <select id="attendance" required>
+            <option value="">Select Response</option>
+            <option>Joyfully accepts</option>
+            <option>Regretfully declines</option>
+        </select>
+
+        <label>Your Wishes</label>
+
+        <textarea id="wishes" rows="3"
+            placeholder="Write your wishes"></textarea>
+
+        <button class="btn" type="submit">Send RSVP ♡</button>
+
+    </form>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="logo">S<span>♡</span>S</div>
+
+    <h2>Forever Begins Here</h2>
+
+    <p>With Love, Sannidh & Sanjana</p>
+
+    <div class="gold-line"></div>
+
+    <p>Thank you for being part of our beautiful journey.</p>
+
+    <a href="#home" class="btn">Back to Top ↑</a>
+
+</footer>
+
+<script>
+
+/* WEDDING DETAILS - CHANGE THESE */
+
+const weddingDate = "2027-04-26T10:00:00";
+
+const venueAddress = "Add your wedding venue address";
+
+const whatsappNumber = "919620042377";
+
+
+/* MOBILE MENU */
+
+const menu = document.getElementById("menu");
+
+const navigation = document.getElementById("navigation");
+
+menu.addEventListener("click", () => {
+
+    navigation.classList.toggle("open");
+
+    menu.textContent =
+        navigation.classList.contains("open") ? "✕" : "☰";
+
+});
+
+navigation.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navigation.classList.remove("open");
+
+        menu.textContent = "☰";
+
+    });
+
+});
+
+
+/* ENVELOPE POPUP */
+
+const modal = document.getElementById("modal");
+
+document.getElementById("openEnvelope").addEventListener("click", () => {
+
+    modal.classList.add("show");
+
+});
+
+document.getElementById("closeModal").addEventListener("click", () => {
+
+    modal.classList.remove("show");
+
+});
+
+document.getElementById("popupDetails").addEventListener("click", () => {
+
+    modal.classList.remove("show");
+
+});
+
+modal.addEventListener("click", event => {
+
+    if(event.target === modal) {
+
+        modal.classList.remove("show");
+
+    }
+
+});
+
+
+/* READ MORE */
+
+document.getElementById("readMore").addEventListener("click", event => {
+
+    const extra = document.getElementById("moreStory");
+
+    extra.hidden = !extra.hidden;
+
+    event.currentTarget.textContent =
+        extra.hidden ? "Read More ♡" : "Read Less ♡";
+
+});
+
+
+/* COUNTDOWN */
+
+function updateCountdown() {
+
+    const distance =
+        new Date(weddingDate).getTime() - Date.now();
+
+    if(distance <= 0) {
+
+        ["days","hours","minutes","seconds"].forEach(id => {
+
+            document.getElementById(id).textContent = "00";
+
+        });
+
+        document.getElementById("countdownMessage").textContent =
+            "Our beautiful day has arrived! ♡";
+
+        return;
+
+    }
+
+    const values = {
+
+        days:Math.floor(distance / 86400000),
+
+        hours:Math.floor((distance % 86400000) / 3600000),
+
+        minutes:Math.floor((distance % 3600000) / 60000),
+
+        seconds:Math.floor((distance % 60000) / 1000)
+
+    };
+
+    Object.entries(values).forEach(([id,value]) => {
+
+        document.getElementById(id).textContent =
+            String(value).padStart(2,"0");
+
+    });
+
+}
+
+updateCountdown();
+
+setInterval(updateCountdown,1000);
+
+
+/* GOOGLE MAPS */
+
+document.getElementById("mapLink").href =
+    "https://www.google.com/maps/search/?api=1&query=" +
+    encodeURIComponent(venueAddress);
+
+
+/* WHATSAPP RSVP */
+
+
+document.getElementById("rsvpForm").addEventListener("submit", event => {
+
+    event.preventDefault();
+
+    if (!/^91\d{10}$/.test(whatsappNumber)) {
+        alert("Please add a valid WhatsApp number in the code.");
+        return;
+    }
+
+    const name =
+        document.getElementById("guestName").value.trim();
+
+    const guests =
+        document.getElementById("guestCount").value;
+
+    const attendance =
+        document.getElementById("attendance").value;
+
+    const wishes =
+        document.getElementById("wishes").value.trim();
+
+    const message =
+        "Wedding RSVP - Sannidh & Sanjana\n" +
+        "Name: " + name + "\n" +
+        "Guests: " + guests + "\n" +
+        "Attendance: " + attendance + "\n" +
+        "Wishes: " + wishes;
+
+    window.open(
+        "https://wa.me/" + whatsappNumber +
+        "?text=" + encodeURIComponent(message),
+        "_blank"
+    );
+
+});
+
+/* ESCAPE KEY */
+
+document.addEventListener("keydown", event => {
+
+    if(event.key === "Escape") {
+
+        modal.classList.remove("show");
+
+        navigation.classList.remove("open");
+
+        menu.textContent = "☰";
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

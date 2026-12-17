@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wedding Invitation</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: #384018;
+    font-family: Georgia, serif;
+}
+
+.wrapper {
+    text-align: center;
+    cursor: pointer;
+    animation: appear 1.5s ease;
+}
+
+/* Photo frame */
+.photo-frame {
+    width: 190px;
+    height: 250px;
+    padding: 7px;
+    margin: auto;
+    border-radius: 50%;
+    background: linear-gradient(
+        135deg,
+        #fff0bd,
+        #bd974d,
+        #f7dfa0,
+        #9a7337
+    );
+    box-shadow:
+        0 0 0 4px #e5cd91,
+        0 0 0 8px #ffffff20,
+        0 15px 40px #0007;
+    transition: .8s ease;
+    animation: float 3s ease-in-out infinite;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #fff4d4;
+}
+
+/* Text */
+.instruction {
+    margin-top: 35px;
+    color: #f8e8bd;
+    font-size: 17px;
+    letter-spacing: 1.5px;
+    font-style: italic;
+}
+
+.small-line {
+    width: 45px;
+    height: 1px;
+    background: #d9bd75;
+    margin: 12px auto;
+}
+
+.tap {
+    color: #d9bd75;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+/* Hover */
+.wrapper:hover .photo-frame {
+    transform: scale(1.06);
+    box-shadow:
+        0 0 0 4px #f7dfa0,
+        0 0 30px #f7dfa080,
+        0 20px 45px #0008;
+}
+
+/* Click animation */
+.wrapper.opening .photo-frame {
+    transform: scale(3);
+    opacity: 0;
+}
+
+.wrapper.opening .instruction,
+.wrapper.opening .small-line,
+.wrapper.opening .tap {
+    opacity: 0;
+    transition: .3s;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile responsive */
+@media(max-width:480px) {
+    .photo-frame {
+        width: 165px;
+        height: 220px;
+    }
+
+    .instruction {
+        font-size: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper" onclick="openInvitation()">
+
+    <div class="photo-frame">
+        <img src="P1.jpg" alt="Couple Photo">
+    </div>
+
+    <p class="instruction">The Beginning of Forever</p>
+
+    <div class="small-line"></div>
+
+    <p class="tap">TAP TO OPEN</p>
+
+</div>
+
+<script>
+function openInvitation() {
+    const wrapper = document.querySelector(".wrapper");
+    wrapper.classList.add("opening");
+
+    setTimeout(() => {
+        window.location.href = "invitation.html";
+    }, 900);
+}
+</script>
+
+</body>
+</html>
